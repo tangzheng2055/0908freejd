@@ -32,7 +32,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 82.47.142.17
 - name: 🇭🇷 HR 04 - xiaohe
   type: vmess
   server: 82.47.142.6
@@ -54,7 +54,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.47.142.17
+  servername: None
 proxy-groups:
 - name: PROXIES
   type: select
